@@ -1,9 +1,66 @@
-/**
- * The following styles get applied inside the editor only.
- *
- * Replace them with your own styles or remove the file completely.
- */
+.wp-block-twohandslifted-flip-card-block-flip-card-block.flip-card-block {
+	border: 1px dashed #d0d0d0;
+	padding: 8px;
+	min-height: 560px;
 
-.wp-block-twohandslifted-flip-card-block-flip-card-block {
-	border: 1px dotted #f00;
+	.flip-card-inner {
+		display: grid;
+		gap: 12px;
+		transform: none;
+	}
+
+	&:hover .flip-card-inner,
+	&:focus-within .flip-card-inner {
+		transform: none;
+	}
+
+	.wp-block-cover.flip-card-front {
+		opacity: 1;
+		transition: none;
+	}
+
+	&:hover .wp-block-cover.flip-card-front,
+	&:focus-within .wp-block-cover.flip-card-front {
+		opacity: 1;
+	}
+
+	.wp-block-cover.flip-card-front,
+	.wp-block-group.flip-card-back {
+		position: relative;
+		inset: auto;
+		width: auto;
+		height: auto;
+		min-height: 260px;
+		border-radius: var(--flip-card-radius, 10px);
+		overflow: hidden;
+		-webkit-backface-visibility: visible;
+		backface-visibility: visible;
+		transform: none;
+	}
+
+	.wp-block-cover.flip-card-front::before,
+	.wp-block-group.flip-card-back::before {
+		position: absolute;
+		top: 8px;
+		left: 8px;
+		display: inline-block;
+		padding: 2px 6px;
+		border-radius: 4px;
+		font-size: 11px;
+		letter-spacing: 0.02em;
+		text-transform: uppercase;
+		z-index: 3;
+	}
+
+	.wp-block-cover.flip-card-front::before {
+		content: 'Front';
+		background: rgba(17, 17, 17, 0.65);
+		color: #fff;
+	}
+
+	.wp-block-group.flip-card-back::before {
+		content: 'Back';
+		background: #1e1e1e;
+		color: #fff;
+	}
 }

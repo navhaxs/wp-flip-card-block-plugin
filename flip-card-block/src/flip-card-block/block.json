@@ -8,12 +8,17 @@
 	"icon": "grid-view",
 	"description": "A Flip Card",
 	"example": {},
+	"attributes": {
+		"cornerRadius": {
+			"type": "number",
+			"default": 10
+		}
+	},
 	"supports": {
 		"html": false
 	},
 	"textdomain": "flip-card-block",
 	"editorScript": "file:./index.js",
 	"editorStyle": "file:./index.css",
-	"style": "file:./style-index.css",
-	"viewScript": "file:./view.js"
+	"style": "file:./style-index.css"
 }
