@@ -50,4 +50,13 @@
 		background: #f7f7f7;
 		color: #1e1e1e;
 	}
+
+	&:has(.wp-block-group.flip-card-back.tw-stretched-link),
+	&:has(.wp-block-group.flip-card-back.tw-stretched-link) .flip-card-inner,
+	&:has(.wp-block-group.flip-card-back.tw-stretched-link)
+		.wp-block-cover.flip-card-front,
+	&:has(.wp-block-group.flip-card-back.tw-stretched-link)
+		.wp-block-group.flip-card-back {
+		cursor: pointer;
+	}
 }
