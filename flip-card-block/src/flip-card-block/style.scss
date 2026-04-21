@@ -60,3 +60,49 @@
 		cursor: pointer;
 	}
 }
+
+@media (max-width: 781px) {
+	.wp-block-twohandslifted-flip-card-block-flip-card-block.flip-card-block {
+		perspective: none;
+		min-height: auto;
+
+		.flip-card-inner {
+			display: grid;
+			gap: 12px;
+			min-height: auto;
+			transform: none;
+			transition: none;
+		}
+
+		&:hover .flip-card-inner,
+		&:focus-within .flip-card-inner {
+			transform: none;
+		}
+
+		.wp-block-cover.flip-card-front,
+		.wp-block-group.flip-card-back {
+			position: relative;
+			inset: auto;
+			width: auto;
+			height: auto;
+			min-height: 0;
+			transform: none;
+			-webkit-backface-visibility: visible;
+			backface-visibility: visible;
+		}
+
+		.wp-block-cover.flip-card-front {
+			opacity: 1;
+			transition: none;
+		}
+
+		&:hover .wp-block-cover.flip-card-front,
+		&:focus-within .wp-block-cover.flip-card-front {
+			opacity: 1;
+		}
+
+		.wp-block-group.flip-card-back {
+			display: flex;
+		}
+	}
+}
