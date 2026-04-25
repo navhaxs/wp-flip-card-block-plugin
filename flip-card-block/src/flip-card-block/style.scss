@@ -67,8 +67,7 @@
 		min-height: auto;
 
 		.flip-card-inner {
-			display: grid;
-			gap: 12px;
+			display: block;
 			min-height: auto;
 			transform: none;
 			transition: none;
@@ -83,7 +82,7 @@
 		.wp-block-group.flip-card-back {
 			position: relative;
 			inset: auto;
-			width: auto;
+			width: 100%;
 			height: auto;
 			min-height: 0;
 			transform: none;
@@ -102,7 +101,11 @@
 		}
 
 		.wp-block-group.flip-card-back {
-			display: flex;
+			display: none;
+		}
+
+		&.is-mobile-tappable .wp-block-cover.flip-card-front {
+			cursor: pointer;
 		}
 	}
 }
